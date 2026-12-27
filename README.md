@@ -10,7 +10,7 @@ SOOP 스트리머를 위한 방송 관리 프로그램 공식 배포 페이지�
 |---|:---:|:---:|:---:|:---:|
 | 시참 & 킬딜 매니저 | v2.4 | 설치형 | [다운로드](https://github.com/slimedayo93/SOOP-Manager-Releases/releases/download/kr.simcham.manager-v2.4.0/Simcham-Manager-Setup-2.4.0.exe) | [자세히 보기](https://github.com/slimedayo93/SOOP-Manager-Releases/releases/tag/kr.simcham.manager-v2.4.0) |
 | 킬딜 매니저 게임 PC | v1.0 | 설치형 | [다운로드](https://github.com/slimedayo93/SOOP-Manager-Releases/releases/download/kr.simcham.killdeal.gamepc-v1.0.0/Killdeal-GamePC-Setup-1.0.0.exe) | [자세히 보기](https://github.com/slimedayo93/SOOP-Manager-Releases/releases/tag/kr.simcham.killdeal.gamepc-v1.0.0) |
-| 빙고 매니저 | v1.0 | 무설치 | [다운로드](https://github.com/slimedayo93/SOOP-Manager-Releases/releases/download/kr.soop.bingo.manager-v1.0.0/SOOP-Bingo-Manager-v1.0.exe) | [자세히 보기](https://github.com/slimedayo93/SOOP-Manager-Releases/releases/tag/kr.soop.bingo.manager-v1.0.0) |
+| 빙고 매니저 | v1.1 | 무설치 | [다운로드](https://github.com/slimedayo93/SOOP-Manager-Releases/releases/download/kr.soop.bingo.manager-v1.1.0/SOOP-Bingo-Manager-v1.1.exe) | [자세히 보기](https://github.com/slimedayo93/SOOP-Manager-Releases/releases/tag/kr.soop.bingo.manager-v1.1.0) |
 | 핀볼 매니저 | v1.0 | 무설치 | [다운로드](https://github.com/slimedayo93/SOOP-Manager-Releases/releases/download/kr.pinball.manager-v1.0.0/Pinball-Manager-v1.0.0.exe) | [자세히 보기](https://github.com/slimedayo93/SOOP-Manager-Releases/releases/tag/kr.pinball.manager-v1.0.0) |
 
 ## 프로그램 소개
@@ -32,6 +32,7 @@ SOOP 스트리머를 위한 방송 관리 프로그램 공식 배포 페이지�
 - 지원 환경: Windows 64비트
 - 설치형 프로그램은 설치 파일을 실행하고, 무설치 프로그램은 EXE를 바로 실행하면 됩니다.
 - 새로운 버전이 출시되면 프로그램 내부의 업데이트 메뉴에서 확인할 수 있습니다.
+- 빙고 매니저 v1.1 수정본을 한 번 수동으로 다운로드하면 이후 자동 업데이트는 기존 EXE의 파일명과 위치를 유지하도록 설계되었습니다.
 - 각 프로그램의 최신 배포일과 상세 변경 사항은 위의 패치 내역에서 확인하세요.
 
 [전체 릴리스 및 이전 버전 보기](https://github.com/slimedayo93/SOOP-Manager-Releases/releases)
