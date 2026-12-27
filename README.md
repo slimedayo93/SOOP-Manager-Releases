@@ -8,17 +8,17 @@ SOOP 스트리머를 위한 방송 관리 프로그램 공식 배포 페이지�
 
 | 프로그램 | 최신 공개 버전 | 실행 방식 | 다운로드 | 패치 내역 |
 |---|:---:|:---:|:---:|:---:|
-| 시참 & 킬딜 매니저 | v2.4 | 설치형 | [다운로드](https://github.com/slimedayo93/SOOP-Manager-Releases/releases/download/kr.simcham.manager-v2.4.0/Simcham-Manager-Setup-2.4.0.exe) | [자세히 보기](https://github.com/slimedayo93/SOOP-Manager-Releases/releases/tag/kr.simcham.manager-v2.4.0) |
-| 킬딜 매니저 게임 PC | v1.0 | 설치형 | [다운로드](https://github.com/slimedayo93/SOOP-Manager-Releases/releases/download/kr.simcham.killdeal.gamepc-v1.0.0/Killdeal-GamePC-Setup-1.0.0.exe) | [자세히 보기](https://github.com/slimedayo93/SOOP-Manager-Releases/releases/tag/kr.simcham.killdeal.gamepc-v1.0.0) |
+| 시참 & 벽킬딜 매니저 | v2.5 | 설치형 | [다운로드](https://github.com/slimedayo93/SOOP-Manager-Releases/releases/download/kr.simcham.manager-v2.5.0/Sicham-Manager-Setup-2.5.0.exe) | [자세히 보기](https://github.com/slimedayo93/SOOP-Manager-Releases/releases/tag/kr.simcham.manager-v2.5.0) |
+| 벽킬딜 매니저 게임 PC | v1.1 | 설치형 | [다운로드](https://github.com/slimedayo93/SOOP-Manager-Releases/releases/download/kr.simcham.killdeal.gamepc-v1.1.0/Killdeal-GamePC-Setup-1.1.0.exe) | [자세히 보기](https://github.com/slimedayo93/SOOP-Manager-Releases/releases/tag/kr.simcham.killdeal.gamepc-v1.1.0) |
 | 빙고 매니저 | v1.1 | 무설치 | [다운로드](https://github.com/slimedayo93/SOOP-Manager-Releases/releases/download/kr.soop.bingo.manager-v1.1.0/SOOP-Bingo-Manager-v1.1.exe) | [자세히 보기](https://github.com/slimedayo93/SOOP-Manager-Releases/releases/tag/kr.soop.bingo.manager-v1.1.0) |
 | 핀볼 매니저 | v1.2 | 무설치 | [다운로드](https://github.com/slimedayo93/SOOP-Manager-Releases/releases/download/kr.pinball.manager-v1.2.0/Pinball-Manager-v1.2.exe) | [자세히 보기](https://github.com/slimedayo93/SOOP-Manager-Releases/releases/tag/kr.pinball.manager-v1.2.0) |
 
 ## 프로그램 소개
 
-**시참 & 킬딜 매니저**  
-시청자 참여권 관리, 별풍선 및 위플랩 룰렛 연동, PUBG 킬딜 기록 집계, OBS 오버레이를 지원합니다.
+**시참 & 벽킬딜 매니저**  
+시청자 참여권 관리, 별풍선 및 위플랩 룰렛 연동, PUBG 벽킬딜 기록 집계, OBS 오버레이를 지원합니다.
 
-**킬딜 매니저 게임 PC**  
+**벽킬딜 매니저 게임 PC**  
 투컴 방송 환경에서 게임 PC의 PUBG 경기 결과를 인식하고 송출 PC의 매니저로 전달합니다. 원컴 방송에는 별도 설치할 필요가 없습니다.
 
 **빙고 매니저**  
