@@ -8,7 +8,7 @@ SOOP 스트리머를 위한 방송 관리 프로그램 공식 배포 페이지�
 
 | 프로그램 | 최신 공개 버전 | 실행 방식 | 다운로드 | 패치 내역 |
 |---|:---:|:---:|:---:|:---:|
-| 시참 & 벽킬딜 매니저 | v3.1 | 설치형 | [다운로드](https://github.com/slimedayo93/SOOP-Manager-Releases/releases/download/kr.simcham.manager-v3.1.0/Sicham-Manager-Setup-3.1.exe) | [자세히 보기](https://github.com/slimedayo93/SOOP-Manager-Releases/releases/tag/kr.simcham.manager-v3.1.0) |
+| 시참 & 벽킬딜 매니저 | v3.1 | 설치형 | [다운로드](https://github.com/slimedayo93/SOOP-Manager-Releases/releases/download/kr.simcham.manager-v3.1.1/Sicham-Manager-Setup-3.1.exe) | [자세히 보기](https://github.com/slimedayo93/SOOP-Manager-Releases/releases/tag/kr.simcham.manager-v3.1.1) |
 | 벽킬딜 매니저 게임 PC | v1.3 | 설치형 | [다운로드](https://github.com/slimedayo93/SOOP-Manager-Releases/releases/download/kr.simcham.killdeal.gamepc-v1.3.0/Killdeal-GamePC-Setup-1.3.exe) | [자세히 보기](https://github.com/slimedayo93/SOOP-Manager-Releases/releases/tag/kr.simcham.killdeal.gamepc-v1.3.0) |
 | 빙고 매니저 | v1.3 | 무설치 | [다운로드](https://github.com/slimedayo93/SOOP-Manager-Releases/releases/download/kr.soop.bingo.manager-v1.3.0/SOOP-Bingo-Manager-v1.3.exe) | [자세히 보기](https://github.com/slimedayo93/SOOP-Manager-Releases/releases/tag/kr.soop.bingo.manager-v1.3.0) |
 | 핀볼 매니저 | v1.4 | 무설치 | [다운로드](https://github.com/slimedayo93/SOOP-Manager-Releases/releases/download/kr.pinball.manager-v1.4.0/Pinball-Manager-v1.4.exe) | [자세히 보기](https://github.com/slimedayo93/SOOP-Manager-Releases/releases/tag/kr.pinball.manager-v1.4.0) |
